@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>REBLE — Daiaphi Lamare · Official Home (concept)</title>
+<meta name="description" content="Reble (Daiaphi Lamare): rapper from Meghalaya. Music, live, film and bookings.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#070506">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070506'/%3E%3Ctext x='32' y='47' font-size='46' text-anchor='middle' fill='%23b0122b' font-family='Georgia,serif' font-weight='bold'%3ER%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:title" content="REBLE — Daiaphi Lamare"><meta property="og:description" content="Rage with a pulse. Poetry with teeth."><meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500;1,6..96,800&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--void:#070506;--wine:#2a070d;--blood:#b0122b;--ember:#e0453a;--bone:#ebe2d6;--ash:#948a86;--line:rgba(235,226,214,.16);
+--d:"Bodoni Moda","Didot",Georgia,serif;--b:"Archivo","Segoe UI",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--void);color:var(--bone);font:400 17px/1.6 var(--b);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 22px;position:relative}
+h1,h2,h3{font-family:var(--d);font-weight:800;margin:0;line-height:.95}
+h2{font-size:clamp(42px,8vw,104px);letter-spacing:-.02em;max-width:11em}
+h2 i{font-weight:500;color:var(--ember)}
+.k{font:600 13px var(--b);color:var(--ash);margin:0 0 18px;letter-spacing:.04em;display:flex;align-items:center;gap:12px}
+.k::before{content:"";width:34px;height:2px;background:var(--blood)}
+.s{padding:clamp(64px,10vw,120px) 0;position:relative;overflow-x:clip}
+/* grain + cursor + progress */
+body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.09;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");animation:gr .6s steps(5) infinite}
+@keyframes gr{20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-2%)}80%{transform:translate(3%,3%)}}
+#cur{position:fixed;left:0;top:0;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;background:radial-gradient(circle,rgba(176,18,43,.28),transparent 65%);pointer-events:none;z-index:5;display:none}
+@media(pointer:fine){#cur{display:block}}
+#bar{position:fixed;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--blood),var(--ember));transform:scaleX(0);transform-origin:left;z-index:100}
+/* intro */
+#pre{position:fixed;inset:0;z-index:200;background:var(--void);display:grid;place-items:center;transition:clip-path 1s cubic-bezier(.8,0,.2,1) .2s;clip-path:inset(0)}
+#pre.go{clip-path:inset(0 0 100% 0)}
+#pre b{font:800 clamp(60px,20vw,240px)/1 var(--d);letter-spacing:-.03em;display:flex}
+#pre b span{display:inline-block;transform:translateY(110%);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
+#pre b span:nth-child(2){animation-delay:.08s;color:var(--blood)}#pre b span:nth-child(3){animation-delay:.16s}#pre b span:nth-child(4){animation-delay:.24s}#pre b span:nth-child(5){animation-delay:.32s}
+@keyframes up{to{transform:none}}
+#pre i{position:absolute;left:0;bottom:0;height:4px;background:var(--blood);width:0;animation:ld 1.3s .2s ease-out forwards}
+@keyframes ld{to{width:100%}}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(12px + env(safe-area-inset-top,0)) 22px 12px;background:linear-gradient(#070506ee,#07050600);transition:transform .4s}
+nav.hide{transform:translateY(-100%)}
+nav .lg{font:800 26px var(--d);text-decoration:none;letter-spacing:.02em}
+nav .lg s{text-decoration:none;color:var(--blood)}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
+nav li a{display:block;padding:8px 10px;font:600 13px var(--b);text-decoration:none;color:var(--ash);white-space:nowrap;position:relative}
+nav li a::after{content:"";position:absolute;left:10px;right:10px;bottom:2px;height:2px;background:var(--blood);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+nav li a:hover{color:var(--bone)}nav li a:hover::after{transform:scaleX(1)}
+.bk{background:var(--blood);color:#fff;font:600 14px var(--b);padding:9px 18px;border-radius:99px;text-decoration:none;white-space:nowrap}
+.bk:hover{background:var(--ember)}
+/* hero */
+#hero{min-height:100svh;position:relative;display:grid;align-items:end;padding:110px 22px 56px;overflow:hidden;isolation:isolate}
+#hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;filter:saturate(.85) contrast(1.1);animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.08)}}
+#hero::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 4px);pointer-events:none}
+#hero::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(#07050688,#0705060a 30%,#070506 96%),radial-gradient(ellipse at 15% 100%,#2a070dcc,transparent 60%)}
+#ember{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#hero h1{font-size:clamp(88px,27vw,380px);letter-spacing:-.04em;line-height:.8;position:relative;margin-left:-.04em;display:inline-block}
+#hero h1 s{text-decoration:none;color:var(--blood)}
+#hero h1::before,#hero h1::after{content:attr(data-t);position:absolute;left:0;top:0;opacity:0;pointer-events:none}
+#hero h1::before{color:var(--blood);clip-path:inset(0 0 58% 0);animation:g1 5s steps(1) infinite}
+#hero h1::after{color:var(--ember);clip-path:inset(55% 0 0 0);animation:g2 5s steps(1) infinite}
+@keyframes g1{0%,88%,100%{opacity:0}89%{opacity:1;transform:translate(-.03em,0)}91%{opacity:1;transform:translate(.04em,0)}93%{opacity:0}}
+@keyframes g2{0%,90%,100%{opacity:0}91%{opacity:1;transform:translate(.03em,0)}94%{opacity:1;transform:translate(-.04em,0)}96%{opacity:0}}
+.sub{font:italic 500 clamp(22px,3.4vw,40px)/1.15 var(--d);max-width:18em;margin:22px 0 10px}
+.hp{max-width:30em;color:#cfc6ba;margin:0 0 26px}
+.btn{display:inline-block;background:var(--bone);color:var(--void);font:600 15px var(--b);padding:14px 26px;border-radius:99px;text-decoration:none;margin:0 10px 10px 0;border:0;cursor:pointer;transition:background .3s,color .3s,transform .3s}
+.btn:hover{background:var(--ember);color:#fff;transform:translateY(-3px)}
+.btn.sp{background:#1DB954;color:#04140a}
+.btn.sp:hover{background:#1ed760;color:#04140a}
+.btn.o{background:none;color:var(--bone);border:1px solid var(--line)}
+.btn.o:hover{border-color:var(--ember);color:var(--ember);background:none}
+.stamp{position:absolute;right:18px;bottom:30px;width:112px;animation:sp 18s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.side{position:absolute;left:6px;top:50%;writing-mode:vertical-rl;transform:rotate(180deg) translateY(50%);font:600 11px var(--b);letter-spacing:.3em;color:var(--ash);display:none}
+@media(min-width:900px){
+#hero{align-items:center}.side{display:block}
+#hero video{inset:7vh 6vw 7vh auto;width:auto;height:86vh;aspect-ratio:9/16;animation:none;box-shadow:0 0 0 1px var(--line),-22px 22px 0 var(--wine)}
+#hero::after{background:radial-gradient(ellipse at 10% 90%,#2a070d99,transparent 60%)}
+#hero .in{max-width:62%}.stamp{right:auto;left:calc(62% - 40px);bottom:12vh}}
+/* marquee */
+.mq{background:var(--blood);overflow:hidden;white-space:nowrap;transform:rotate(-1.5deg) scale(1.04);margin:-14px 0 -6px;position:relative;z-index:6;border-block:2px solid #000}
+.mq div{display:inline-block;padding:10px 0;font:800 clamp(22px,4vw,40px) var(--d);animation:mq 28s linear infinite}
+.mq span{margin:0 22px}.mq i{font-style:normal;color:var(--void)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* reveal */
+.rv{transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv:not(.in){opacity:0;transform:translateY(36px)}
+.cr{transition:clip-path 1.2s cubic-bezier(.7,0,.2,1)}
+.js .cr:not(.in){clip-path:inset(0 100% 0 0)}
+/* story */
+#story{background:var(--bone);color:#150d0e}
+#story .k{color:#6b5e5a}#story h2 i{color:var(--blood)}
+.bgw{position:absolute;left:-2vw;top:4%;font:800 clamp(160px,38vw,520px)/.8 var(--d);color:transparent;-webkit-text-stroke:2px rgba(21,13,14,.08);pointer-events:none;user-select:none;white-space:nowrap}
+.two{display:grid;gap:50px;margin-top:44px}
+@media(min-width:900px){.two{grid-template-columns:5fr 6fr;align-items:start}}
+.duo{position:relative;aspect-ratio:4/5;max-width:440px;width:100%;overflow:hidden;background:#000;--x:50%;touch-action:pan-y;box-shadow:16px 16px 0 var(--blood)}
+.duo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.duo .top{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.duo .ln{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--bone);box-shadow:0 0 18px var(--blood)}
+.duo .ln::after{content:"↔";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:var(--blood);color:#fff;display:grid;place-items:center;font-size:20px}
+.duo .nm{position:absolute;bottom:14px;font:800 24px var(--d);color:#fff;text-shadow:0 2px 10px #000}
+.duo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cap{font:600 13px var(--b);color:#6b5e5a;margin-top:30px}
+.lead{font:500 clamp(22px,2.6vw,30px)/1.35 var(--d);margin:0 0 22px;max-width:22em}
+.copy p{max-width:34em;margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 0;padding-top:20px;border-top:2px solid #150d0e;max-width:34em}
+.stats b{display:block;font:800 clamp(44px,8vw,76px)/1 var(--d);color:var(--blood)}
+.stats small{font:600 12px var(--b);color:#6b5e5a}
+#yrs{display:flex;gap:2px;overflow-x:auto;margin-top:64px;scrollbar-width:thin;position:relative}
+#yrs button{flex:0 0 auto;background:none;border:0;border-bottom:3px solid rgba(21,13,14,.2);padding:12px 18px;font:800 24px var(--d);color:#6b5e5a;cursor:pointer;transition:color .3s}
+#yrs button:hover{color:var(--blood)}
+#yrs button[aria-selected=true]{color:var(--blood);border-color:var(--blood)}
+#pan{background:#150d0e;color:var(--bone);padding:clamp(24px,5vw,54px);min-height:230px;position:relative;overflow:hidden}
+#pan .yr{position:absolute;right:-.03em;bottom:-.14em;font:800 clamp(120px,24vw,300px)/1 var(--d);color:transparent;-webkit-text-stroke:1.5px rgba(176,18,43,.55);pointer-events:none}
+#pan h3{font-size:clamp(28px,4.4vw,52px);margin-bottom:12px;max-width:16em;position:relative}
+#pan p{margin:0;max-width:36em;color:#cfc6ba;position:relative}
+#pan.sw>*{animation:sw .5s both}
+@keyframes sw{from{opacity:0;transform:translateX(24px)}}
+/* music */
+#music{background:radial-gradient(ellipse at 100% 0,#2a070d,transparent 60%)}
+.tr{color:inherit;text-decoration:none;display:grid;grid-template-columns:92px 1fr;gap:20px;align-items:center;padding:22px 8px;border-top:1px solid var(--line);position:relative;overflow:hidden;isolation:isolate;transition:padding .35s}
+.tr:last-child{border-bottom:1px solid var(--line)}
+.tr::before{content:"";position:absolute;inset:0;background:var(--wine);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.7,0,.2,1);z-index:-1}
+.tr:hover::before{transform:scaleX(1)}.tr:hover{padding-left:22px}
+.th{width:92px;height:92px;object-fit:cover;display:block;box-shadow:5px 5px 0 var(--blood);transition:transform .4s,box-shadow .4s}
+.tr:hover .th{transform:rotate(-4deg) scale(1.08);box-shadow:8px 8px 0 var(--ember)}
+.tr h3{font-size:clamp(26px,4.6vw,50px)}
+.tr p{margin:4px 0 0;color:var(--ash);font-size:15px;max-width:42em}
+.tr em{font:600 12px var(--b);font-style:normal;color:var(--ember);display:block;margin-bottom:6px}
+/* extras */
+.film{background:#0a0607;border-block:1px solid var(--line);overflow:hidden;padding:34px 0;position:relative}
+.film::before,.film::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,#cfc6ba99 0 20px,transparent 20px 42px)}
+.film::before{top:10px}.film::after{bottom:10px}
+.film .tk{display:flex;gap:14px;width:max-content;animation:fm 55s linear infinite}
+.film.rev .tk{animation-direction:reverse}.film:hover .tk{animation-play-state:paused}
+@keyframes fm{to{transform:translateX(-50%)}}
+.fm{position:relative;flex:0 0 auto;height:clamp(210px,34vw,330px);background:var(--blood);overflow:hidden}
+.fm img{height:100%;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.2) brightness(1.3);transition:filter .5s}
+.fm:hover img{mix-blend-mode:normal;filter:none}
+.fm span{position:absolute;left:10px;bottom:8px;font:600 11px var(--b);letter-spacing:.14em;color:#fff;text-shadow:0 1px 6px #000}
+.tw{position:relative;display:inline-block}
+.drip{position:absolute;left:3%;top:74%;width:94%;height:clamp(40px,11vw,150px);overflow:visible;pointer-events:none}
+.drip path{stroke:var(--blood);stroke-linecap:round;fill:none;stroke-dasharray:70;stroke-dashoffset:70;animation:dp 2.6s 1.8s cubic-bezier(.3,.7,.3,1) forwards}
+@keyframes dp{to{stroke-dashoffset:0}}
+#story::before,#story::after{content:"";position:absolute;left:0;right:0;height:42px;background:var(--bone);clip-path:polygon(0 100%,0 40%,5% 10%,9% 55%,14% 0,20% 60%,26% 20%,33% 70%,40% 5%,47% 50%,54% 15%,61% 65%,68% 0,75% 55%,82% 20%,90% 60%,96% 10%,100% 45%,100% 100%)}
+#story::before{top:-41px}#story::after{bottom:-41px;transform:scaleY(-1)}
+.mq2{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:6px 0}
+.mq2 div{display:inline-block;font:800 clamp(50px,11vw,130px)/1 var(--d);color:transparent;-webkit-text-stroke:1.5px rgba(235,226,214,.35);animation:mq 40s linear infinite reverse}
+.mq2 span{margin:0 26px}.mq2 i{font-style:normal;color:var(--blood);-webkit-text-stroke:0}
+.mus{display:grid;gap:44px}
+@media(min-width:900px){.mus{grid-template-columns:7fr 4fr;align-items:start}.mp{position:sticky;top:90px}}
+.mp{margin:0;aspect-ratio:4/5;position:relative;overflow:hidden;box-shadow:14px 14px 0 var(--wine),0 0 0 1px var(--line)}
+.mp img{width:100%;height:100%;object-fit:cover;display:block}
+#alter{background:linear-gradient(#070506,var(--wine))}
+#alter .bgw{left:auto;right:-2vw;-webkit-text-stroke:2px rgba(176,18,43,.3)}
+.alt{display:grid;gap:44px;align-items:center}
+@media(min-width:900px){.alt{grid-template-columns:5fr 6fr}}
+.ap{display:block;aspect-ratio:1;overflow:hidden;box-shadow:-18px 18px 0 var(--blood);max-width:460px;width:100%}
+.ap img{width:100%;height:100%;object-fit:cover;filter:contrast(1.1)}
+.bgimg{position:absolute;right:0;top:0;height:100%;width:min(60%,680px);object-fit:cover;opacity:.3;filter:grayscale(1) contrast(1.15);-webkit-mask-image:linear-gradient(90deg,transparent,#000 65%);mask-image:linear-gradient(90deg,transparent,#000 65%);pointer-events:none}
+/* red themed halftone for covers (light touch) */
+.ht{position:relative;overflow:hidden;background:#1a0a0d;isolation:isolate}
+.ht img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.55) sepia(.4) contrast(1.1) brightness(1.2);transition:filter .5s}
+.ht::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,#e0203d,#7a0f22);mix-blend-mode:overlay;opacity:.7;pointer-events:none;transition:opacity .5s}
+.ht::after{content:"";position:absolute;inset:0;z-index:2;background:radial-gradient(circle,rgba(42,7,13,.9) 26%,transparent 30%) 0 0/5px 5px;opacity:.26;pointer-events:none;transition:opacity .5s}
+.ht:hover img,.ht.on img,.tr:hover .ht img{filter:none}
+.ht:hover::after,.ht.on::after,.tr:hover .ht::after,.ht:hover::before,.ht.on::before,.tr:hover .ht::before{opacity:0}
+.sq{aspect-ratio:1}
+.hint{font:600 12px var(--b);color:var(--ash);letter-spacing:.04em;margin:18px 0 0}
+.sl{display:inline-block;margin-top:10px;font:600 12px var(--b);color:#1ed760;letter-spacing:.04em}
+/* live */
+#live{background:#0d0809}
+.bw{position:absolute;right:-3vw;top:6%;font:800 clamp(150px,36vw,480px)/.8 var(--d);color:transparent;-webkit-text-stroke:2px rgba(176,18,43,.4);pointer-events:none;user-select:none}
+.live{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.live{grid-template-columns:4fr 6fr}}
+.fr{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 0 0 1px var(--line),18px 18px 0 var(--wine)}
+.fr video{width:100%;height:100%;object-fit:cover;display:block}
+.fr::after{content:"● REC";position:absolute;left:14px;top:12px;font:600 12px var(--b);letter-spacing:.1em;color:#fff;animation:rec 1.4s steps(2) infinite}
+@keyframes rec{50%{opacity:.2}}
+.pp{position:absolute;right:12px;bottom:12px;width:46px;height:46px;border-radius:50%;border:1px solid var(--bone);background:#070506cc;color:var(--bone);cursor:pointer;z-index:2}
+.rw{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.rw b{font:800 18px var(--d);color:var(--ember)}.rw em{font-style:normal;color:var(--ash)}
+/* glimpse */
+#glimpse{position:relative;min-height:90svh;display:grid;place-items:center;text-align:center;overflow:hidden;isolation:isolate;padding:80px 22px}
+#glimpse video{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;z-index:-2;filter:saturate(.8) contrast(1.1)}
+#glimpse::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#070506,#07050655 25%,#07050655 75%,#070506),#2a070d66}
+#glimpse q{display:block;font:italic 800 clamp(38px,8vw,110px)/.98 var(--d);max-width:11em;quotes:none}
+#glimpse small{display:block;margin-top:20px;color:#cfc6ba;font-size:14px}
+/* gallery */
+.gal{columns:2;column-gap:12px;margin-top:44px}
+@media(min-width:900px){.gal{columns:3;column-gap:18px}}
+.gal button{display:block;width:100%;padding:0;margin:0 0 14px;border:0;background:#000;cursor:zoom-in;overflow:hidden;break-inside:avoid;position:relative}
+.gal img{width:100%;display:block;transition:transform .8s,filter .5s;filter:saturate(.85) brightness(.9)}
+.gal button::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(176,18,43,.55));opacity:0;transition:opacity .4s}
+.gal button:hover img{transform:scale(1.07);filter:saturate(1.15) brightness(1)}
+.gal button:hover::after{opacity:1}
+#lb{position:fixed;inset:0;z-index:150;background:#070506f2;display:none;place-items:center;padding:20px;cursor:zoom-out}
+#lb.on{display:grid}#lb img{max-width:100%;max-height:92vh;box-shadow:0 0 0 1px var(--line),0 30px 90px #000}
+/* film */
+.cards{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));margin-top:46px;perspective:1000px}
+.card{display:block;color:inherit;text-decoration:none;position:relative;background:#120b0c;overflow:hidden;transform:rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .25s,box-shadow .3s;box-shadow:0 0 0 1px var(--line)}
+.card:hover{box-shadow:0 0 0 1px var(--blood),14px 14px 0 var(--wine)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;transition:transform .8s}
+.card:hover img{transform:scale(1.05)}
+.card .tx{padding:22px 24px 28px;position:relative;background:#120b0c}
+.card h3{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+.card p{margin:0;color:#d6cdc1;font-size:15px}
+.card em{font:600 12px var(--b);font-style:normal;color:var(--ember);margin-bottom:10px}
+/* recognition */
+#rec{background:var(--wine)}
+.cols{display:grid;gap:34px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:46px}
+.cols h3{font-size:28px;border-top:3px solid var(--ember);padding-top:14px;margin-bottom:10px}
+.cols p{margin:0;color:#d6cdc1}
+/* merch */
+#merch{background:radial-gradient(ellipse at 0 100%,#2a070d,transparent 55%),#0d0809}
+.mh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.mh h2{font-size:clamp(38px,6vw,76px)}
+.mg{display:grid;gap:12px;margin-top:34px;grid-template-columns:repeat(2,1fr)}
+.mi{position:relative;display:block;overflow:hidden;background:#e4ded5;aspect-ratio:1/1.08;border:0;padding:0;cursor:pointer;box-shadow:0 0 0 1px var(--line);transition:transform .4s,box-shadow .4s;text-align:left;color:inherit;text-decoration:none}
+.mi img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply;transition:transform .8s}
+.mi img.cv{object-fit:cover;mix-blend-mode:normal}
+.mi::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,#070506ee);pointer-events:none}
+.mi:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 0 0 1px var(--blood),10px 10px 0 var(--wine);z-index:2}
+.mi:hover img{transform:scale(1.07)}
+.mi span{position:absolute;left:12px;bottom:10px;right:12px;z-index:2;color:#fff;font:800 clamp(16px,2.2vw,22px)/1.1 var(--d)}
+.mi span small{display:block;font:600 11px var(--b);color:#d6cdc1;margin-top:3px;letter-spacing:.04em}
+.mi i{position:absolute;right:10px;top:10px;z-index:2;background:var(--blood);color:#fff;font:800 14px var(--d);font-style:normal;padding:5px 10px;transform:rotate(5deg);box-shadow:3px 3px 0 #000}
+@media(min-width:900px){.mg{grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:250px 250px;gap:14px}.mi{aspect-ratio:auto}.mi.a,.mi.b{grid-row:span 2}}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button,.sz button{min-width:42px;padding:9px 14px;background:none;border:1px solid var(--line);color:var(--bone);font:600 13px var(--b);cursor:pointer;transition:all .2s}
+.chips button:hover,.sz button:hover{border-color:var(--ember)}
+.chips button[aria-pressed=true],.sz button[aria-pressed=true]{background:var(--bone);color:var(--void);border-color:var(--bone)}
+.vp{padding:110px 0 80px;min-height:100svh}
+.bkl{display:inline-block;font:600 14px var(--b);color:var(--ash);text-decoration:none;margin-bottom:18px}.bkl:hover{color:var(--ember)}
+.sbar{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin:26px 0}
+.sbar select{width:auto;padding:10px 12px;font-size:14px}
+.sg{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:900px){.sg{grid-template-columns:repeat(4,1fr)}}
+.sc{color:inherit;text-decoration:none;display:block}
+.pt{position:relative;aspect-ratio:1/1.1;background:#e4ded5;overflow:hidden;box-shadow:0 0 0 1px var(--line);transition:box-shadow .3s,transform .3s}
+.pt img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply;transition:transform .8s}
+.pt img.cv{object-fit:cover;mix-blend-mode:normal}
+.sc:hover .pt{box-shadow:0 0 0 1px var(--blood),8px 8px 0 var(--wine);transform:translate(-2px,-2px)}
+.sc:hover .pt img{transform:scale(1.06)}
+.tg{position:absolute;left:10px;top:10px;background:var(--blood);color:#fff;font:600 10px var(--b);letter-spacing:.08em;padding:4px 9px;z-index:2}
+.sc h3{font-size:clamp(18px,2.2vw,24px);margin:12px 0 2px}
+.sc p{margin:0;color:var(--ash);font-size:13px}
+.pr{font:800 20px var(--d);color:var(--ember);margin:6px 0}
+.pr small{font:600 11px var(--b);color:var(--ash);margin-left:8px}
+.pg{display:grid;gap:36px}
+@media(min-width:900px){.pg{grid-template-columns:1fr 1fr;align-items:start}.pgi{position:sticky;top:90px}}
+.pgi .pt{aspect-ratio:1;max-width:540px}
+.pgd h1{font-size:clamp(36px,6vw,66px);margin:6px 0 10px}
+.pgd .lead{font:500 18px/1.5 var(--b);color:#cfc6ba;margin:0 0 20px;max-width:32em}
+.og{margin:20px 0}
+.ol{display:flex;gap:10px;font:600 13px var(--b);color:var(--ash);margin-bottom:8px}.ol b{color:var(--bone)}
+.sz{display:flex;gap:6px;flex-wrap:wrap}
+.qt{display:inline-flex;align-items:center;border:1px solid var(--line)}
+.qt button{background:none;border:0;color:var(--bone);width:42px;height:42px;font-size:20px;cursor:pointer}.qt span{min-width:34px;text-align:center;font-weight:600}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
+.acts .btn{margin:0}
+.gd{margin-top:8px;font-size:13px;background:none;border:0;color:var(--ember);text-decoration:underline;cursor:pointer;padding:0}
+.gt{width:100%;max-width:420px;border-collapse:collapse;font-size:14px;margin:12px 0}
+.gt td,.gt th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
+.dt{margin-top:26px;border-top:1px solid var(--line)}
+.dt details{border-bottom:1px solid var(--line);padding:14px 0}
+.dt summary{cursor:pointer;font:600 15px var(--b)}
+.dt ul{margin:10px 0 0;padding-left:18px;color:#cfc6ba;font-size:15px}
+.rel{margin-top:70px}.rel h2{font-size:clamp(30px,4vw,48px);margin-bottom:22px}
+.rel .sg{grid-template-columns:repeat(2,1fr)}@media(min-width:900px){.rel .sg{grid-template-columns:repeat(3,1fr)}}
+.bagb{display:flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);color:var(--bone);border-radius:99px;padding:8px 12px;cursor:pointer;font:600 13px var(--b);transition:border-color .3s}
+.bagb:hover{border-color:var(--ember)}.bagb.pop{animation:pop .5s}
+@keyframes pop{40%{transform:scale(1.25);border-color:var(--blood)}}
+#dr{position:fixed;inset:0;z-index:140;visibility:hidden}
+#dr.on{visibility:visible}
+#dr .dbg{position:absolute;inset:0;background:#000a;opacity:0;transition:opacity .4s}
+#dr.on .dbg{opacity:1}
+#dr aside{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:#0f0a0b;border-left:1px solid var(--blood);padding:22px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+#dr.on aside{transform:none}
+#dr h3{font-size:34px}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.dh button{background:none;border:0;color:var(--bone);font-size:30px;cursor:pointer}
+#bl{list-style:none;margin:0;padding:0;overflow:auto;flex:1}
+#bl li{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+#bl img{width:64px;height:64px;object-fit:contain;background:#e4ded5}
+#bl b{display:block;font:600 15px var(--b)}#bl small{color:var(--ash)}
+#bl button{background:none;border:0;color:var(--ash);cursor:pointer;font:600 12px var(--b);text-decoration:underline}
+.tt{display:flex;justify-content:space-between;font:800 22px var(--d);padding:16px 0;border-top:2px solid var(--blood)}
+.emp{color:var(--ash);padding:30px 0}
+/* book */
+form{display:grid;gap:14px;max-width:560px}
+label{display:grid;gap:6px;font:600 14px var(--b);color:var(--ash)}
+input:not([type=range]),select,textarea{font:400 17px var(--b);background:#0f0a0b;color:var(--bone);border:1px solid var(--line);padding:13px 14px;border-radius:2px;width:100%;transition:border-color .3s}
+input:focus,select:focus,textarea:focus{border-color:var(--blood);outline:0}
+textarea{min-height:120px;resize:vertical}
+.bgrid{display:grid;gap:44px}@media(min-width:900px){.bgrid{grid-template-columns:5fr 6fr}}
+footer{border-top:1px solid var(--line);padding:36px 22px calc(46px + env(safe-area-inset-bottom,0));color:var(--ash);font-size:14px}
+footer p{max-width:60em;margin:0 0 10px}footer a{color:var(--ember)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv,.cr{opacity:1;clip-path:none;transform:none}#pre{display:none}}
+</style>
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><b><span>R</span><span>e</span><span>b</span><span>l</span><span>e</span></b><i></i></div>
+<div id="bar"></div><div id="cur"></div>
+<nav id="nv" aria-label="Primary"><a class="lg" href="#hero">Re<s>b</s>le</a><ul><li><a href="#story">Story</a></li><li><a href="#music">Music</a></li><li><a href="#live">Live</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#screen">Film</a></li><li><a href="#merch">Merch</a></li></ul><button class="bagb" id="bagb" type="button" aria-label="Open bag"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><b id="bagn">0</b></button><a class="bk" href="#book">Book</a></nav>
+
+<div id="v-home">
+<header id="hero">
+<video id="hv" muted loop playsinline autoplay preload="auto" poster="assets/hero-poster.jpg" aria-label="Looping portrait clip of Reble in black with silver rings and mesh gloves"><source src="assets/hero.mp4" type="video/mp4"></video>
+<canvas id="ember" aria-hidden="true"></canvas>
+<div class="side" aria-hidden="true">DAIAPHI LAMARE ✕ MEGHALAYA ✕ NORTHEAST INDIA</div>
+<div class="in">
+<div class="tw"><h1 data-t="REBLE">Re<s>b</s>le</h1><svg class="drip" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M28 0v30" stroke-width="7"/><path d="M92 0v52" stroke-width="6"/><path d="M168 0v22" stroke-width="8"/><path d="M236 0v44" stroke-width="6"/><path d="M308 0v28" stroke-width="7"/><path d="M372 0v56" stroke-width="6"/></svg></div>
+<p class="sub">Rage with a pulse. Poetry with teeth.</p>
+<p class="hp">Daiaphi Lamare, rapper and songwriter from West Jaintia Hills, Meghalaya. From Shillong cyphers to Rolling Loud India and the Dhurandhar soundtrack.</p>
+<a class="btn" href="https://music.apple.com/artist/263179944" target="_blank" rel="noopener">Listen on Apple Music</a><a class="btn sp" href="https://open.spotify.com/artist/3MsxNLVtDVGxjEaxgKAoi0" target="_blank" rel="noopener">Find her on Spotify</a>
+</div>
+<svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><circle cx="60" cy="60" r="57" fill="#070506cc" stroke="#b0122b" stroke-width="2"/><text style="font:600 10px Archivo,sans-serif;fill:#ebe2d6;letter-spacing:2.2px"><textPath href="#cp">REBLE ✕ MEGHALAYA ✕ 25 IN 26 ✕ </textPath></text><circle cx="60" cy="60" r="18" fill="#b0122b"/><text x="60" y="68" text-anchor="middle" style="font:800 22px 'Bodoni Moda',serif;fill:#ebe2d6">R</text></svg>
+</header>
+<div class="mq" aria-hidden="true"><div><span>MEGHALAYA</span><i>✕</i><span>SHILLONG</span><i>✕</i><span>NORTHEAST</span><i>✕</i><span>DHURANDHAR</span><i>✕</i><span>25 IN 26</span><i>✕</i><span>NEW RIOT</span><i>✕</i><span>PRAYING MANTIS</span><i>✕</i><span>MEGHALAYA</span><i>✕</i><span>SHILLONG</span><i>✕</i><span>NORTHEAST</span><i>✕</i><span>DHURANDHAR</span><i>✕</i><span>25 IN 26</span><i>✕</i><span>NEW RIOT</span><i>✕</i><span>PRAYING MANTIS</span><i>✕</i></div></div>
+
+<div class="film" id="f1" aria-hidden="true"></div>
+<main>
+<section class="s" id="story"><div class="bgw" aria-hidden="true" data-p="-.12">DUAL</div><div class="w">
+<p class="k rv">Two names, one voice</p>
+<h2 class="rv">Daiaphi answers. <i>Reble</i> says it.</h2>
+<div class="two">
+<div><div class="duo cr" id="duo"><img src="assets/p1.jpg" alt="Close-up portrait of Daiaphi in soft studio light"><img class="top" src="assets/p7.jpg" alt="Black and white portrait of Reble behind an ornate lace mask"><div class="ln"></div><span class="nm" style="left:16px">Reble</span><span class="nm" style="right:16px">Daiaphi</span><input type="range" min="0" max="100" value="50" id="rg" aria-label="Slide between Daiaphi and Reble"></div><p class="cap">Drag to switch persona</p></div>
+<div class="copy">
+<p class="lead rv">Reble is the persona for everything the polite version isn’t allowed to say: the ego, the anger, the rebellion.</p>
+<p class="rv">Born in Nangbah, West Jaintia Hills, Daiaphi grew up between Khasi and Pnar cultures and moved through Shillong, Guwahati and Bengaluru. She started writing lyrics at ten, took the stage name Daya in 2018 so her family wouldn’t find out, and became Reble in 2019.</p>
+<p class="rv">Her sound mixes hip-hop with trap, hardcore, alternative and R&amp;B. She raps for the Northeast, and she is clear she is a headliner, not filler on a lineup.</p>
+<div class="stats"><div><b data-n="7">0</b><small>film songs</small></div><div><b data-n="2">0</b><small>EPs</small></div><div><b data-n="4">0</b><small>honours</small></div></div>
+</div></div>
+<div id="yrs" role="tablist" aria-label="Timeline"></div>
+<div id="pan" role="tabpanel"></div>
+</div></section>
+
+<section class="s" id="music"><div class="w mus"><div>
+<p class="k rv">Discography</p>
+<h2 class="rv">Every verse <i>draws blood.</i></h2>
+<div id="list" style="margin-top:44px"></div>
+<p class="hint">Tap a release to open it on Spotify. Hover a cover for its original colours.</p>
+<p style="margin-top:30px"><a class="btn" href="https://music.apple.com/artist/263179944" target="_blank" rel="noopener">Open on Apple Music</a><a class="btn sp" href="https://open.spotify.com/artist/3MsxNLVtDVGxjEaxgKAoi0" target="_blank" rel="noopener">Open on Spotify</a></p></div>
+<figure class="mp cr"><img src="assets/p2.jpg" alt="Reble with hands in mesh gloves and silver rings over her face, a rainbow light streak across the frame" loading="lazy"></figure>
+</div></section>
+<div class="mq2" aria-hidden="true"><div><span>NEW RIOT</span><i>✕</i><span>PRAYING MANTIS</span><i>✕</i><span>KILL SWITCH</span><i>✕</i><span>ENTROPY</span><i>✕</i><span>NEW RIOT</span><i>✕</i><span>PRAYING MANTIS</span><i>✕</i><span>KILL SWITCH</span><i>✕</i><span>ENTROPY</span><i>✕</i></div></div>
+<section class="s" id="alter"><div class="bgw" aria-hidden="true">JANE</div><div class="w alt">
+<a class="ap cr" href="https://open.spotify.com/album/3ceS9V7c9Anlb4CrnsSlsi" target="_blank" rel="noopener" aria-label="Listen to Entropy on Spotify"><img src="assets/cent.jpg" alt="Entropy EP cover: Reble in a red suit on an office chair" loading="lazy"></a>
+<div><p class="k rv">Alter ego</p><h2 class="rv">Meet <i>Jane.</i></h2>
+<p class="rv" style="max-width:30em;color:#d6cdc1;margin-top:24px">On her debut EP <b>Entropy</b>, Reble introduced Jane, an alter ego, alongside “Changes”, a song written from the perspective of her future self. Rolling Stone India named both as standouts.</p>
+<p class="rv" style="max-width:30em;color:#d6cdc1">Entropy came out on 25 November 2022 via Kamani Records: four tracks including “Bond Fission”, “Changes”, “Peace of Mine” (with Adwait Pattanaik) and “Jane”, a quick cut about a world coming apart.</p>
+<p class="rv"><a class="btn sp" href="https://open.spotify.com/album/3ceS9V7c9Anlb4CrnsSlsi" target="_blank" rel="noopener">Listen to Entropy on Spotify</a></p></div></div></section>
+
+<section class="s" id="live"><div class="bw" aria-hidden="true" data-p=".1">RIOT</div><div class="w live">
+<div><p class="k rv">On stage</p><h2 class="rv">The <i>riot</i> is live.</h2>
+<p style="max-width:28em;color:#cfc6ba;margin:24px 0">Cherry Blossom Festival, NH7 Weekender, the first Rolling Loud India and now an international stage. Her sets are loud, tight and personal.</p>
+<div class="rw"><b>2027</b><span>Weverse Con Festival, India <em>· announced lineup</em></span></div>
+<div class="rw"><b>2025</b><span>Rolling Loud India, Kharghar</span></div>
+<div class="rw"><b>2024</b><span>Bacardi NH7 Weekender · Shillong Cherry Blossom Festival</span></div>
+<p style="margin-top:22px"><a class="btn" href="#book">Book a show</a></p></div>
+<div class="fr cr"><video id="lv" muted loop playsinline preload="metadata" poster="assets/live-poster.jpg" aria-label="Concert edit: Reble performing on stage with a microphone"><source src="assets/live.mp4" type="video/mp4"></video><button class="pp" id="lp" aria-label="Pause video">❚❚</button></div>
+</div></section>
+
+<section id="glimpse"><video id="gv" muted loop playsinline preload="metadata" poster="assets/glimpse-poster.jpg" aria-hidden="true"><source src="assets/glimpse.mp4" type="video/mp4"></video>
+<div><q class="rv">I’m not filler, I’m a headliner.</q><small>Reble, on festival lineups · as quoted in Elle India</small></div></section>
+
+<section class="s" id="gallery"><div class="w">
+<p class="k rv">Frames</p><h2 class="rv">Light <i>and</i> shadow.</h2>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section class="s" id="screen" style="background:#0d0809"><div class="w">
+<p class="k rv">On screen</p>
+<h2 class="rv">From the street <i>to the soundtrack.</i></h2>
+<p class="hint">Tap a card to open the soundtrack on Spotify. Hover a cover for its original colours.</p>
+<div class="cards" id="cards">
+<a class="card" href="https://open.spotify.com/album/3MqNFtmEnrwzmen3K91TsI" target="_blank" rel="noopener"><div class="ht sq"><img src="assets/clk.jpg" alt="Cover of Thani Lokah Murakkaari from Lokah Chapter 1: Chandra" loading="lazy"></div><div class="tx"><em>Malayalam · 2025</em><h3>Lokah Chapter 1: Chandra</h3><p>“Thani Lokah Murakkaari”, with Jakes Bejoy and Jyoti Nooran.</p><span class="sl">Listen on Spotify ↗</span></div></a>
+<a class="card" href="https://open.spotify.com/album/0PAYCDhgdfFOQDZpPWSucv" target="_blank" rel="noopener"><div class="ht sq"><img src="assets/cdh.jpg" alt="Dhurandhar soundtrack cover" loading="lazy"></div><div class="tx"><em>Hindi · 2025</em><h3>Dhurandhar</h3><p>Three songs with Shashwat Sachdev: “Naal Nachna”, “Run Down the City – Monica” and “Move – Yeh Ishq Ishq”.</p><span class="sl">Listen on Spotify ↗</span></div></a>
+<a class="card" href="https://open.spotify.com/album/4jlyYLklV3kTBA6trX3bpj" target="_blank" rel="noopener"><div class="ht sq"><img src="assets/cdr.jpg" alt="Dhurandhar: The Revenge soundtrack cover" loading="lazy"></div><div class="tx"><em>Hindi · 2026</em><h3>Dhurandhar: The Revenge</h3><p>Four songs including “Aari Aari”, “Main Aur Tu”, “Vaari Jaavan” and “Rang De Lal (Oye Oye)”.</p><span class="sl">Listen on Spotify ↗</span></div></a>
+</div></div></section>
+
+<section class="s" id="merch"><div class="w">
+<div class="mh"><div><p class="k rv">Merch</p><h2 class="rv">Capsule 01. <i>Wear the riot.</i></h2></div><a class="btn" href="#store">Shop the drop</a></div>
+<div class="mg" id="mg"></div>
+<p style="margin-top:18px;color:var(--ash);font-size:13px">Concept store with demo products and placeholder prices.</p>
+</div></section>
+
+<section class="s" id="rec"><img class="bgimg" src="assets/p3.jpg" alt="" loading="lazy"><div class="w">
+<p class="k rv">Recognition</p><h2 class="rv">The <i>noise</i> got noticed.</h2>
+<div class="cols">
+<div class="rv"><h3>CNN-News18 Indian of the Year 2026</h3><p>Youth Icon.</p></div>
+<div class="rv"><h3>TIMD Awards 2024</h3><p>Best Emerging Hip-Hop Artist of the Year.</p></div>
+<div class="rv"><h3>Rolling Stone India</h3><p>Future of Music 2025. “Talk of the Town” on the best independent singles of 2022.</p></div>
+<div class="rv"><h3>Vogue India</h3><p>One of eight emerging Indian women in hip-hop, 2021.</p></div>
+</div></div></section>
+
+<div class="film rev" id="f2" aria-hidden="true"></div>
+<section class="s" id="book"><img class="bgimg" src="assets/p6.jpg" alt="" loading="lazy"><div class="w bgrid">
+<div><p class="k rv">Bookings</p><h2 class="rv">Let’s make <i>noise.</i></h2><p style="max-width:26em;color:#cfc6ba;margin-top:24px">Shows, festivals, brand projects, features and film work. Tell the team what you have in mind.</p></div>
+<form id="f" data-to="bookings@reble.example"><label>Name<input name="Name" required></label><label>Enquiry type<select name="Type"><option>Live show</option><option>Brand partnership</option><option>Feature or collaboration</option><option>Film or music supervision</option><option>Press</option></select></label><label>City and date<input name="City and date"></label><label>Details<textarea name="Details" required></textarea></label><button class="btn" type="submit">Send enquiry</button></form>
+</div></section>
+</main>
+</div>
+<div id="v-store" class="vp" hidden><div class="w"><a class="bkl" href="#hero">← Back to home</a><p class="k">Merch</p><h2>Capsule 01.</h2>
+<div class="sbar"><div class="chips" id="chips" role="group" aria-label="Filter"></div><select id="srt" aria-label="Sort"><option value="0">Featured</option><option value="1">Price: low to high</option><option value="2">Price: high to low</option></select></div>
+<div class="sg" id="sg"></div><p style="margin-top:30px;color:var(--ash);font-size:13px">Concept store. Mockups, prices and options are placeholders; orders open an email and take no payment.</p></div></div>
+<div id="v-prod" class="vp" hidden></div>
+
+<div id="dr" aria-hidden="true"><div class="dbg" id="dbg"></div><aside role="dialog" aria-label="Your bag"><div class="dh"><h3>Your bag</h3><button type="button" id="dx" aria-label="Close bag">×</button></div><ul id="bl"></ul><div class="tt"><span>Total</span><span id="tot">₹0</span></div><a class="btn" id="chk" href="#">Send order request</a></aside></div>
+<div id="lb" role="dialog" aria-label="Enlarged photo"><img alt=""></div>
+<footer><div class="w"><p><b>Concept website.</b> Designed as a proposal for Reble. Booking email, forms and any dates beyond those cited are placeholders; forms open the visitor’s email app and store nothing. Photos and video supplied by the site creator; credits to be confirmed.</p>
+<p>Facts from public sources: <a href="https://en.wikipedia.org/wiki/Reble" target="_blank" rel="noopener">Wikipedia</a>, Esquire India, Homegrown, Rolling Stone India, Elle India and The Hindu. Follow <a href="https://www.instagram.com/rebleofficial/" target="_blank" rel="noopener">@rebleofficial</a>.</p></div></footer>
+
+<script>
+var $=function(s){return document.querySelector(s)},rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var T=[["2018","Daya","Starts out as Daya with the Shillong group Symphonic Movement, keeping music from her family."],
+["2019","Reble is born","Takes the name Reble. Releases debut single “Bad”, produced by D-Mon of Khasi Bloodz, then “Believe”."],
+["2021","Vogue India","Named among eight emerging Indian women in hip-hop."],
+["2022","Entropy","Debut EP on Kamani Records, with the alter ego Jane and the video for “Bond Fission”."],
+["2024","On the circuit","Wins Best Emerging Hip-Hop Artist at the TIMD Awards, plays NH7 Weekender and releases “Terror” and “Kill Switch” for Red Bull 64 Bars."],
+["2025","New Riot","Joins Rolling Stone India’s Future of Music list, releases “New Riot” and plays the first Rolling Loud India. Graduates in civil engineering."],
+["2026","Breakthrough","Dhurandhar songs reach a mass audience. “Praying Mantis” lands in May, the EP 25 IN 26 on 12 November, and she wins Youth Icon at Indian of the Year."]];
+var M=[["2026 · EP","25 IN 26","Six tracks via Homegrown Music with Atlantic Records: Solar, Zendo, Warlord, New Riot, Honesty and Praying Mantis. Childhood, ambition, relationships and power.","https://open.spotify.com/album/45rfAOsDZfWkxprOQ5j7kc"],
+["2026 · Single","Praying Mantis","Released 7 May 2026 with a music video. Her first independent release of 2026, and the closing track of 25 IN 26.","https://open.spotify.com/album/0FZoOvzYo8La6K82yKnjIn"],
+["2025 · Single","New Riot","Produced by Parimal Shais and guitarist Krishna M Sujith. Distorted synths, phonk and Memphis rap; featured in the series Deli Boys. Also on 25 IN 26.","https://open.spotify.com/track/4WKhNnb89EsGAFkeV1GRrX"],
+["2024 · Single","Kill Switch","Her Red Bull 64 Bars verse, produced by Parimal Shais (October 2024).","https://open.spotify.com/album/3F8OrOkV7hYTj95UkCGurw"],
+["2022 · EP","Entropy","Debut EP on Kamani Records, 25 November 2022. Four tracks that turned melodic and introspective, including “Jane”.","https://open.spotify.com/album/3ceS9V7c9Anlb4CrnsSlsi"]];
+var C=["assets/c25.jpg","assets/cpm.jpg","assets/cnr.jpg","assets/cks.jpg","assets/cent.jpg"];
+var P=["assets/p1.jpg","assets/p2.jpg","assets/p3.jpg","assets/p4.jpg","assets/p5.jpg","assets/p6.jpg","assets/p7.jpg"];
+var G=["Close-up portrait in dark studio light, black hair and silver buckles","Hands in mesh gloves and silver rings over her face with a rainbow light streak","Black and white profile with silver chains and finger rings","Singing into a microphone under red stage light","Mid-performance in a black studded outfit, hands forming a heart","Performing under orange stage lights with a microphone to her face","Black and white portrait behind an ornate lace mask"];
+/* intro */
+function out(){var e=$("#pre");if(!e||e.classList.contains("go"))return;e.classList.add("go");setTimeout(function(){e.remove()},1500)}
+addEventListener("load",function(){setTimeout(out,rm?0:1500)});setTimeout(out,4500);
+/* timeline */
+var y=$("#yrs"),p=$("#pan");
+function show(i){[].forEach.call(y.children,function(b,j){b.setAttribute("aria-selected",j==i)});p.classList.remove("sw");void p.offsetWidth;p.innerHTML='<span class="yr" aria-hidden="true">'+T[i][0]+'</span><h3>'+T[i][1]+'</h3><p>'+T[i][2]+'</p>';p.classList.add("sw")}
+T.forEach(function(t,i){var b=document.createElement("button");b.type="button";b.role="tab";b.textContent=t[0];b.onclick=function(){show(i)};y.appendChild(b)});show(T.length-1);
+$("#list").innerHTML=M.map(function(m,i){return '<a class="tr" href="'+m[3]+'" target="_blank" rel="noopener" aria-label="Listen to '+m[1]+' on Spotify"><div class="th ht"><img alt="" src="'+C[i]+'"></div><div><em>'+m[0]+'</em><h3>'+m[1]+'</h3><p>'+m[2]+'</p><span class="sl">Listen on Spotify ↗</span></div></a>'}).join("");
+/* gallery */
+var gal=$("#gal"),lb=$("#lb"),li=lb.querySelector("img");
+G.forEach(function(a,i){var b=document.createElement("button");b.type="button";b.className="cr";b.setAttribute("data-p",i%2?".05":"-.04");b.setAttribute("aria-label","Enlarge: "+a);b.innerHTML='<img src="'+P[i]+'" alt="'+a+'" loading="lazy">';b.onclick=function(){li.src=P[i];li.alt=a;lb.classList.add("on")};gal.appendChild(b)});
+lb.onclick=function(){lb.classList.remove("on")};addEventListener("keydown",function(e){if(e.key=="Escape")lb.classList.remove("on")});
+/* persona slider */
+var duo=$("#duo"),rg=$("#rg");rg.oninput=function(){duo.style.setProperty("--x",rg.value+"%")};
+var swept=0;function sweep(){if(swept||rm)return;swept=1;var t=0,id=setInterval(function(){t+=.05;var v=50+Math.sin(t*3)*38*(1-t/3.2);rg.value=v;rg.oninput();if(t>3.2){clearInterval(id);rg.value=50;rg.oninput()}},16)}
+/* reveals, counters, video */
+function cnt(el){var n=+el.dataset.n,t=0;var id=setInterval(function(){t++;el.textContent=Math.round(n*Math.min(1,t/30));if(t>=30)clearInterval(id)},35)}
+var RV=[].slice.call(document.querySelectorAll(".rv,.cr,.stats")),VD=["hv","lv","gv"].map(function(i){return document.getElementById(i)});
+function done(t){t.classList.add("in");if(t.id=="duo")setTimeout(sweep,900);t.querySelectorAll("[data-n]").forEach(cnt)}
+function rev(){var h=innerHeight;RV=RV.filter(function(t){var r=t.getBoundingClientRect();if(r.top<h*.96&&r.bottom>0){done(t);return false}return true});
+VD.forEach(function(v){var r=v.getBoundingClientRect(),on=r.top<h&&r.bottom>0;if(on&&!v.dataset.paused&&!(rm&&v.id!="lv")){if(v.paused)v.play().catch(function(){})}else if(!v.paused)v.pause()})}
+setInterval(rev,500);setTimeout(function(){RV.forEach(done);RV=[]},6000);
+VD.forEach(function(v){if(rm)v.removeAttribute("autoplay")});
+function film(id,o){var t=document.createElement("div");t.className="tk";var h="";for(var k=0;k<2;k++)o.forEach(function(i,n){h+='<div class="fm"><img src="'+P[i]+'" alt=""><span>REB ▸ 0'+(n+1)+'A</span></div>'});t.innerHTML=h;$(id).appendChild(t)}
+film("#f1",[0,3,2,5,1,4,6]);film("#f2",[6,4,1,5,2,3,0]);
+var lp=$("#lp"),lv=$("#lv");lp.onclick=function(){if(lv.paused){delete lv.dataset.paused;lv.play();lp.textContent="❚❚";lp.setAttribute("aria-label","Pause video")}else{lv.dataset.paused=1;lv.pause();lp.textContent="▶";lp.setAttribute("aria-label","Play video")}};
+/* scroll: progress, parallax, nav hide */
+var pe=[].slice.call(document.querySelectorAll("[data-p]")),ly=0,tk=0;
+function sc(){tk=0;rev();var h=document.documentElement,s=scrollY;$("#bar").style.transform="scaleX("+(s/(h.scrollHeight-innerHeight||1))+")";$("#nv").classList.toggle("hide",s>ly&&s>400&&!document.getElementById("v-home").hidden);ly=s;if(rm)return;pe.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)return;el.style.translate="0 "+((r.top+r.height/2-innerHeight/2)*el.dataset.p)+"px"});var g=$("#glimpse").getBoundingClientRect();if(g.bottom>0&&g.top<innerHeight)$("#gv").style.transform="translateY("+(g.top*-.08)+"px)"}
+addEventListener("scroll",function(){if(!tk){tk=1;requestAnimationFrame(sc)}},{passive:true});sc();
+/* cursor glow + card tilt */
+var cu=$("#cur"),cx=0,cy=0,tx=0,ty=0;
+addEventListener("pointermove",function(e){tx=e.clientX;ty=e.clientY});
+(function lp2(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cu.style.transform="translate("+cx+"px,"+cy+"px)";requestAnimationFrame(lp2)})();
+document.querySelectorAll(".card").forEach(function(c){c.onpointermove=function(e){if(rm)return;var r=c.getBoundingClientRect();c.style.setProperty("--ry",((e.clientX-r.left)/r.width-.5)*10+"deg");c.style.setProperty("--rx",(-((e.clientY-r.top)/r.height-.5))*10+"deg")};c.onpointerleave=function(){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")}});
+/* embers */
+(function(){var c=$("#ember"),x=c.getContext("2d"),W,H,ps=[];function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener("resize",rs);
+for(var i=0;i<70;i++)ps.push({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.4,v:Math.random()*.0012+.0004,s:Math.random()*6,a:Math.random()*.7+.2});
+function f(){x.clearRect(0,0,W,H);ps.forEach(function(q){q.y-=q.v;q.s+=.02;if(q.y<-.02){q.y=1.02;q.x=Math.random()}var px=(q.x+Math.sin(q.s)*.012)*W,py=q.y*H;x.beginPath();x.fillStyle="rgba(224,69,58,"+q.a*(q.y)+")";x.shadowColor="#b0122b";x.shadowBlur=10;x.arc(px,py,q.r,0,7);x.fill()});if(!rm)requestAnimationFrame(f)}f()})();
+/* merch */
+var PR=[
+{n:"Praying Mantis Tee",cat:"Apparel",d:"Washed black tee carrying the Praying Mantis cover art, split red and blue.",p:1999,i:"assets/m-tee.jpg",o:{Size:["S","M","L","XL","XXL"],Fit:["Regular","Oversized"]},det:["Front print: Praying Mantis artwork","Washed black finish","Fabric and print specs to be confirmed"]},
+{n:"New Riot Hoodie",cat:"Apparel",d:"Distressed charcoal hoodie with the lace-mask New Riot print across the back.",p:3499,i:"assets/m-hood.jpg",o:{Size:["S","M","L","XL","XXL"],Fit:["Regular","Oversized"]},det:["Back print: New Riot","Faded charcoal with cracked sleeve detail","Fabric and print specs to be confirmed"]},
+{n:"Mask Tote",cat:"Accessories",d:"Black canvas tote with the REBLE lace-mask print.",p:799,i:"assets/m-tote.jpg",o:{},det:["Black canvas, reinforced handles","Front print: REBLE lace mask","Dimensions to be confirmed"]},
+{n:"Concert Series Poster",cat:"Prints",d:"Live and raw: a torn-paper collage poster from the Capsule 01 concert series.",p:499,i:"assets/m-poster.jpg",cv:1,o:{Size:["A3","A2"],Finish:["Matte","Gloss"]},det:["Collage print, Capsule 01","Paper and print specs to be confirmed"]}];
+var bag=[],pick={},cat="All",srt=0,cur=-1,qty=1;
+function fm(n){return "₹"+n.toLocaleString("en-IN")}
+function dflt(p){var o={};Object.keys(p.o).forEach(function(k){o[k]=p.o[k].indexOf("M")>-1&&k=="Size"?"M":p.o[k][0]});return o}
+function img(p){return '<img'+(p.cv?' class="cv"':'')+' src="'+p.i+'" alt="'+p.n+' mockup" loading="lazy">'}
+/* home collage */
+$("#mg").innerHTML=[3,1,0,2].map(function(k,j){var p=PR[k];return '<a class="mi '+"abcd"[j]+'" href="#p-'+k+'" aria-label="'+p.n+', '+fm(p.p)+'">'+img(p)+'<i>'+fm(p.p)+'</i><span>'+p.n+'<small>'+p.cat+'</small></span></a>'}).join("");
+/* store */
+function renderStore(){var cs=["All","Apparel","Accessories","Prints"];$("#chips").innerHTML=cs.map(function(c){return '<button type="button" aria-pressed="'+(c==cat)+'">'+c+'</button>'}).join("");
+var l=PR.map(function(p,k){return {p:p,k:k}}).filter(function(x){return cat=="All"||x.p.cat==cat});if(srt==1)l.sort(function(a,b){return a.p.p-b.p.p});if(srt==2)l.sort(function(a,b){return b.p.p-a.p.p});
+$("#sg").innerHTML=l.map(function(x){return card(x.k)}).join("")}
+function card(k){var p=PR[k];return '<a class="sc" href="#p-'+k+'"><div class="pt"><span class="tg">Capsule 01</span>'+img(p)+'</div><h3>'+p.n+'</h3><p>'+p.cat+'</p><div class="pr">'+fm(p.p)+'</div></a>'}
+$("#chips").onclick=function(e){var b=e.target.closest("button");if(b){cat=b.textContent;renderStore()}};
+$("#srt").onchange=function(){srt=+this.value;renderStore()};
+/* product page */
+function renderProd(k){var p=PR[k];if(!p){location.hash="#store";return}
+if(cur!=k){qty=1;pick[k]=dflt(p);cur=k}var o=pick[k],ks=Object.keys(p.o);
+var og=ks.map(function(g){return '<div class="og"><div class="ol">'+g+' <b>'+o[g]+'</b></div><div class="sz" data-g="'+g+'" role="group" aria-label="'+g+'">'+p.o[g].map(function(v){return '<button type="button" aria-pressed="'+(v==o[g])+'">'+v+'</button>'}).join("")+'</div>'+(g=="Size"&&p.cat=="Apparel"?'<button class="gd" type="button" id="gdb">Size guide</button><div id="gdt" hidden><table class="gt"><tr><th>Size</th><th>Chest (cm)</th></tr><tr><td>S</td><td>100</td></tr><tr><td>M</td><td>104</td></tr><tr><td>L</td><td>108</td></tr><tr><td>XL</td><td>112</td></tr><tr><td>XXL</td><td>116</td></tr></table><small style="color:var(--ash)">Demo sizing, to be confirmed.</small></div>':'')+'</div>'}).join("");
+var rel=PR.map(function(_,j){return j}).filter(function(j){return j!=k}).map(card).join("");
+$("#v-prod").innerHTML='<div class="w"><a class="bkl" href="#store">← All merch</a><div class="pg"><div class="pgi"><div class="pt"><span class="tg">Capsule 01</span>'+img(p)+'</div></div><div class="pgd"><p class="k">'+p.cat+'</p><h1>'+p.n+'</h1><div class="pr">'+fm(p.p)+'<small>demo price</small></div><p class="lead">'+p.d+'</p>'+og+'<div class="og"><div class="ol">Quantity</div><div class="qt"><button type="button" data-q="-1" aria-label="Fewer">−</button><span id="qv">'+qty+'</span><button type="button" data-q="1" aria-label="More">+</button></div></div><div class="acts"><button class="btn" type="button" id="addb">Add to bag</button><button class="btn o" type="button" id="buyb">Buy now</button></div><div class="dt"><details open><summary>Details</summary><ul>'+p.det.map(function(d){return "<li>"+d+"</li>"}).join("")+'</ul></details><details><summary>Shipping and returns</summary><ul><li>Placeholder policy: shipping and return terms to be set by the store owner.</li></ul></details></div></div></div><div class="rel"><h2>You may also like</h2><div class="sg">'+rel+'</div></div></div>'}
+$("#v-prod").onclick=function(e){var t=e.target,g=t.closest(".sz");if(g&&t.closest("button")){var v=t.closest("button").textContent;pick[cur][g.dataset.g]=v;[].forEach.call(g.children,function(c){c.setAttribute("aria-pressed",c==t.closest("button"))});g.previousElementSibling.querySelector("b").textContent=v;return}
+var q=t.closest("[data-q]");if(q){qty=Math.max(1,Math.min(9,qty+ +q.dataset.q));$("#qv").textContent=qty;return}
+if(t.id=="gdb"){var d=$("#gdt");d.hidden=!d.hidden;return}
+if(t.id=="addb"||t.id=="buyb"){addBag(cur,pick[cur],qty);if(t.id=="buyb")dr(true);else{t.textContent="Added ✓";setTimeout(function(){t.textContent="Add to bag"},1200)}}};
+/* bag */
+function addBag(k,o,q){var key=JSON.stringify(o),f=bag.filter(function(x){return x.k==k&&JSON.stringify(x.o)==key})[0];if(f)f.q+=q;else bag.push({k:k,o:JSON.parse(key),q:q});upd();var bb=$("#bagb");bb.classList.remove("pop");void bb.offsetWidth;bb.classList.add("pop")}
+function ot(o){return Object.keys(o).map(function(g){return o[g]}).join(" · ")}
+function upd(){var n=0,t=0;$("#bl").innerHTML=bag.length?bag.map(function(x,j){var p=PR[x.k];n+=x.q;t+=p.p*x.q;return '<li><img src="'+p.i+'" alt=""><div><b>'+p.n+'</b><small>'+(ot(x.o)?ot(x.o)+" · ":"")+"Qty "+x.q+" · "+fm(p.p*x.q)+'</small></div><button type="button" data-rm="'+j+'">Remove</button></li>'}).join(""):'<li class="emp">Your bag is empty.</li>';$("#bagn").textContent=n;$("#tot").textContent=fm(t);
+var body=bag.map(function(x){var p=PR[x.k];return x.q+" x "+p.n+" ("+ot(x.o)+")"}).join("\n")+"\nTotal: "+fm(t);$("#chk").href="mailto:store@reble.example?subject="+encodeURIComponent("Order request")+"&body="+encodeURIComponent(body)}
+$("#bl").onclick=function(e){var b=e.target.closest("[data-rm]");if(b){bag.splice(+b.dataset.rm,1);upd()}};
+function dr(o){$("#dr").classList.toggle("on",o);$("#dr").setAttribute("aria-hidden",!o)}
+$("#bagb").onclick=function(){dr(true)};$("#dx").onclick=$("#dbg").onclick=function(){dr(false)};addEventListener("keydown",function(e){if(e.key=="Escape")dr(false)});upd();
+/* routing */
+var V={home:$("#v-home"),store:$("#v-store"),prod:$("#v-prod")},was="home";
+function route(hh){var h=typeof hh=="string"?hh:location.hash,v="home";if(h=="#store"){v="store";renderStore()}else if(/^#p-\d+$/.test(h)){v="prod";renderProd(+h.slice(3))}
+Object.keys(V).forEach(function(k){V[k].hidden=k!=v});dr(false);
+if(v!="home")scrollTo(0,0);else if(was!="home"){var t=null;try{t=h.length>1?document.querySelector(h):null}catch(e){}setTimeout(function(){t?t.scrollIntoView():scrollTo(0,0)},30)}
+was=v;setTimeout(rev,60)}
+addEventListener("hashchange",function(){route()});route();
+document.addEventListener("click",function(e){var a=e.target.closest("a[href^='#']");if(!a)return;var h=a.getAttribute("href");if(h=="#store"||/^#p-\d+$/.test(h)||V.home.hidden){e.preventDefault();try{location.hash=h}catch(x){}route(h)}});
+/* form */
+$("#f").onsubmit=function(e){e.preventDefault();var f=e.target,b=[];new FormData(f).forEach(function(v,k){b.push(k+": "+v)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent("Booking enquiry")+"&body="+encodeURIComponent(b.join("\n"))};
+</script>
+</body>
+</html>
